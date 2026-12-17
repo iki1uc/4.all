@@ -1,6 +1,12 @@
 {
-  "id": "4ALL-2BE4-ITEM-01",
-  "type": "2be4-node",
-  "name": "4ALL 2be4 Node",
-  "description": "4ALL schreibt Zero-Three 0/1 und Systemstatus in 2be4."
+  "id": "4ALL-2BE4-W3W9-ITEM-01",
+  "type": "2be4-node-w3-w9-bio",
+  "name": "4ALL 2be4 Wurzel3 Wurzel9 BIO Node",
+  "code": "4ALL.2BE4.W3W9.BIO.BNIOS.BIOSEN",
+  "description": "4ALL schreibt Zero-Three 0/1 aus Wurzel 3, entfaltet in Wurzel 9, und misst BIO ueber BNIOS und BIOSEN als Massnahme.",
+  "wurzel3": "0/1 Ursprung",
+  "wurzel9": "81/729 Entfaltung",
+  "bio": "Leben",
+  "bnios": "Innen-System",
+  "biosen": "Messen und Massnahme"
 }
