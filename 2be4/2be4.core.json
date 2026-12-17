@@ -1,9 +1,28 @@
 {
-  "id": "2BE4-X414-EVO1-R01",
+  "id": "2BE4-W3-W9-BIO-01",
+  "name": "2be4 Wurzel3 Wurzel9 BIO",
+  "code": "W3.0-1 / W9.81-729 / BIO-BNIOS-BIOSEN",
   "source": "4ALL",
-  "zeroRef": {
-    "zero": "Z3-0",
-    "one": "Z3-1"
+  "wurzel": {
+    "w3": {
+      "zero": "Z3-0",
+      "one": "Z3-1",
+      "satz": "Wurzel 3 schreibt 0 und 1"
+    },
+    "w9": {
+      "feld": 81,
+      "raum": 729,
+      "satz": "Wurzel 9 entfaltet 3 zu 9 zu 81 zu 729"
+    }
+  },
+  "bio": {
+    "bio": "Leben gegeben",
+    "bnios": "Bio-System innen, Zustand lesen",
+    "biosen": "Bio messen, Maßnahme setzen, Ergebnis bezeugen"
+  },
+  "massnahme": {
+    "regel": "Nur messen was lebt. Nur setzen was gemessen ist.",
+    "schritte": ["BIO", "BNIOS", "BIOSEN", "MASSNAHME", "ZEUGE"]
   },
   "x4": {
     "font": "X4-Default",
